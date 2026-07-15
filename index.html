@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Positive Thinking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Positive Thinking</h1>
+
+        <p>Click the button below to read today's positive thought.</p>
+
+        <button onclick="showThought()">Today's Thought</button>
+
+        <p id="thought"></p>
+    </div>
+
+    <script>
+        function showThought() {
+            document.getElementById("thought").innerHTML =
+            "Every small step you take today brings you closer to your goals. Believe in yourself and keep moving forward.";
+        }
+    </script>
+
+</body>
+</html>
